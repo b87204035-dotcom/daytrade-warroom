@@ -1,0 +1,256 @@
+{
+  "version": "1.0",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05 00:03:58",
+  "market": {
+    "bias": "偏多作戰",
+    "reason": "上漲家數占優，期貨外資部位未形成反向壓力。",
+    "risk": "中",
+    "tag": "偏多",
+    "tone": "positive"
+  },
+  "futures": {
+    "foreign_net_oi": 0,
+    "trust_net_oi": 0,
+    "dealer_net_oi": 0,
+    "put_call_ratio": "—"
+  },
+  "long_candidates": [
+    {
+      "code": "1303",
+      "name": "南亞",
+      "close": 274.5,
+      "volume": 91686786,
+      "change_pct": 8.07,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 100,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "close": 826.0,
+      "volume": 40099521,
+      "change_pct": 8.83,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 100,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "close": 209.0,
+      "volume": 27320233,
+      "change_pct": 7.46,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 97,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "close": 399.5,
+      "volume": 41663485,
+      "change_pct": 6.82,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 94,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "close": 620.0,
+      "volume": 32056229,
+      "change_pct": 6.9,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 94,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "8046",
+      "name": "南電",
+      "close": 787.0,
+      "volume": 16688566,
+      "change_pct": 7.37,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 94,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "close": 14.19,
+      "volume": 63586447,
+      "change_pct": 6.69,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 93,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "close": 221.0,
+      "volume": 11922477,
+      "change_pct": 8.33,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 92,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "close": 172.0,
+      "volume": 36775730,
+      "change_pct": 6.17,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 91,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "close": 18.0,
+      "volume": 21719007,
+      "change_pct": 5.94,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 90,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "2312",
+      "name": "金寶",
+      "close": 25.95,
+      "volume": 15019879,
+      "change_pct": 6.79,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 89,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "close": 180.0,
+      "volume": 20773632,
+      "change_pct": 5.57,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 88,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "6112",
+      "name": "邁達特",
+      "close": 51.7,
+      "volume": 13260661,
+      "change_pct": 7.04,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 88,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "close": 24.15,
+      "volume": 293132366,
+      "change_pct": 5.46,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 87,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "close": 13.88,
+      "volume": 68940279,
+      "change_pct": 5.47,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 87,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "1711",
+      "name": "永光",
+      "close": 34.6,
+      "volume": 8383273,
+      "change_pct": 7.79,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 87,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "close": 120.0,
+      "volume": 50526941,
+      "change_pct": 5.26,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 86,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "close": 12.32,
+      "volume": 37156521,
+      "change_pct": 5.21,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 86,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "6672",
+      "name": "騰輝電子-KY",
+      "close": 452.5,
+      "volume": 11103207,
+      "change_pct": 6.97,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 86,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    },
+    {
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "close": 13.25,
+      "volume": 22618593,
+      "change_pct": 4.74,
+      "volume_ratio": "—",
+      "foreign_net": 0,
+      "score": 84,
+      "reason": "成交量達門檻、價格上漲；法人與五日均量待資料源補齊"
+    }
+  ],
+  "reversal_watch": [],
+  "risks": [
+    "目前公開 API 未完整提供個股外資買賣超、融資維持率與五日均量，相關欄位不虛構。",
+    "漲停／跌停反向法人策略需接入逐股法人資料後才會自動列出。",
+    "盤後資料不等於隔日開盤方向，進場仍須看量價與停損。"
+  ],
+  "sources": {
+    "TWSE上市行情": {
+      "ok": true,
+      "note": "1382筆"
+    },
+    "TAIFEX期權籌碼": {
+      "ok": false,
+      "note": "PCR：Expecting value: line 1 column 1 (char 0)"
+    }
+  }
+}
